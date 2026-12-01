@@ -9,7 +9,8 @@ Repère : en local (`npm start`), tout ce qui manque s'affiche en grisé « à c
 - [x] Visuel FCGM (mockup + icône) à droite du projet, champ `visual`
 - [x] Carrousel Kalisport (back-office + mobile) à droite du projet, champ `gallery`, avec plein écran
 - [x] Vérifier que les noms visibles dans les captures Kalisport (clients de la boutique, « MALO Charlotte », photos de profil) sont des données de démo
-- [ ] Visuels pour Kanban et Gestion de mariage (même format : PNG transparent, déposer dans `src/assets/projects/<projet>/`)
+- [x] Carrousel Kanban / Trackway (5 captures, navigateur retiré)
+- [ ] Visuels pour Gestion de mariage (dépôt dans `src/assets/projects/mariage/`, puis champ `visual` ou `gallery`)
 
 ## 2. Études de cas (`src/app/services/projects.data.ts`, champ `caseStudy`)
 
@@ -22,12 +23,12 @@ Le plus important pour un profil lead : le **pourquoi** des décisions, pas seul
 - [ ] **FCGM**
   - [ ] Qui a décidé quoi (toi, l'équipe, le client) et avec quelles contraintes (délai, budget)
   - [ ] Chiffres de l'étude d'impact (téléchargements, utilisateurs pendant le tournoi…)
-- [x] **Kanban**
-  - [x] Le pourquoi des choix techniques
-  - [x] Résultats : en ligne ? utilisé ? ce que tu en as appris
-- [x] **Gestion de mariage**
-  - [x] Pourquoi trois surfaces séparées, pourquoi NestJS plutôt que Spring Boot
-  - [x] Résultats : c'est pour ton mariage ? nombre d'invités, RSVP reçus, retours (c'est un super point d'accroche, à dire)
+- [ ] **Kanban**
+  - [x] Résultats : projet d'entraînement en local, dépôt bientôt public
+  - [x] Le pourquoi des choix techniques (apprendre Spring, uniquement les briques utiles)
+  - [ ] Nettoyer le dépôt et le passer en public, puis ajouter le lien GitHub sur le portfolio
+- [x] **Gestion de mariage** : décisions justifiées (deux dépôts, NestJS vs Spring Boot) et résultats remplis
+  - [ ] (optionnel) Ce que l'utilisation réelle pour ton mariage a révélé et qui motive la refonte
 
 ## 3. Parcours (`src/app/services/career.data.ts`)
 

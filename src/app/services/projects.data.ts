@@ -10,10 +10,17 @@ export const PROJECTS: Project[] = [
     mainTechs: ['Java', 'Spring Boot', 'Angular', 'TypeScript'],
     allTechs: ['Spring Security', 'Spring Data JPA', 'PostgreSQL', 'Docker'],
     role: 'Conception & développement',
+    gallery: [
+      { src: 'assets/projects/kanban/boards.webp', alt: 'Liste des boards, regroupés par catégorie' },
+      { src: 'assets/projects/kanban/board-kanban.webp', alt: 'Board Kanban : colonnes, priorités et catégories' },
+      { src: 'assets/projects/kanban/roadmap.webp', alt: 'Roadmap client générée depuis le board' },
+      { src: 'assets/projects/kanban/partage-roadmap.webp', alt: 'Partage de la roadmap : lien avec expiration et mot de passe' },
+      { src: 'assets/projects/kanban/roadmap-partagee.webp', alt: 'Roadmap partagée, vue client en lecture seule' },
+    ],
     caseStudy: {
       context: `Projet personnel pour pratiquer l'écosystème Spring Boot de bout en bout : sécurisation des endpoints, persistance, conteneurisation.`,
-      // TODO : pour chaque décision, ajouter le « pourquoi » (alternative écartée, contrainte).
       decisions: [
+        `Stack choisie pour apprendre l'écosystème Spring, en n'utilisant que les briques dont le projet avait besoin : Spring Security pour l'authentification, Spring Data JPA / Hibernate pour la persistance`,
         `Roadmaps client générées depuis les boards, partageables via URL publique ou protégée par mot de passe`,
         `API REST Spring Boot (Spring Web), architecture Controller / Service / Repository, build Maven`,
         `Authentification Spring Security + JWT, avec des niveaux d'accès public / protégé`,
@@ -21,8 +28,11 @@ export const PROJECTS: Project[] = [
         `Frontend Angular : gestion des boards, drag-and-drop des tâches, vue roadmap dédiée`,
         `Conteneurisation Docker Compose : API, frontend et base de données`,
       ],
-      // TODO : état du projet (en ligne ? utilisé ?) et ce que tu en as appris.
-      results: [],
+      // TODO (optionnel) : ce que ce projet t'a appris sur Spring Boot.
+      results: [
+        `Projet d'entraînement, en développement local`,
+        `Dépôt bientôt ouvert en public sur GitHub, après nettoyage`,
+      ],
     },
   },
   {
@@ -30,20 +40,26 @@ export const PROJECTS: Project[] = [
     label: 'Projet personnel · Fullstack',
     title: 'Gestion de mariage DIY',
     year: '2026',
-    tagline: 'Solution fullstack – backend NestJS, frontend Angular, site vitrine NextJS invités, roadmap mobile Ionic.',
+    tagline: 'Solution pour organiser son mariage : site vitrine NextJS et application Angular / NestJS / PostgreSQL, conteneurisée avec Docker et déployée via GitHub Actions.',
     mainTechs: ['Angular', 'TypeScript', 'NestJS', 'NextJS'],
-    allTechs: ['PostgreSQL', 'Prisma ORM', 'Docker'],
+    allTechs: ['PostgreSQL', 'Prisma ORM', 'Docker', 'GitHub Actions'],
     role: 'Conception & développement',
     caseStudy: {
-      context: `Organiser un mariage, pensé comme un produit à part entière, avec des besoins différents pour les mariés et pour les invités.`,
-      // TODO : pourquoi trois surfaces séparées ? pourquoi NestJS plutôt que Spring Boot ici ?
+      context: `Une solution pour organiser son mariage soi-même, pensée comme un produit à part entière : un site vitrine pour présenter la solution, et l'application de gestion elle-même.`,
       decisions: [
-        `Trois surfaces distinctes : gestion pour les mariés (Angular, composants standalone), site invités en NextJS (programme, infos pratiques, RSVP), application mobile en roadmap (Ionic / Capacitor, connectée aux endpoints NestJS)`,
-        `Backend NestJS modulaire avec injection de dépendances et décorateurs, un paradigme proche de Spring Boot`,
-        `PostgreSQL + Prisma ORM (migrations, relations, transactions), le tout conteneurisé avec Docker Compose`,
+        `Deux dépôts séparés, car les objectifs diffèrent : le site vitrine en NextJS est léger, sert à amener vers l'application et ne bougera presque plus une fois terminé ; l'essentiel du travail se fait sur l'application`,
+        `Application : front Angular (composants standalone), backend NestJS, base PostgreSQL avec Prisma ORM (migrations, relations, transactions)`,
+        `NestJS plutôt que Spring Boot : je voulais livrer vite, et j'étais encore en apprentissage sur Java. TypeScript de bout en bout, avec des outils que je maîtrisais déjà : Prisma au lieu de JPA / Hibernate, authentification JWT au lieu de Spring Security`,
+        `Même architecture côté backend que côté Angular : modules, injection de dépendances, décorateurs, guards, pipes`,
+        `Le tout conteneurisé avec Docker, avec une CI/CD via GitHub Actions`,
+        `Application mobile en roadmap (Ionic / Capacitor), connectée à l'API NestJS`,
       ],
-      // TODO : utilisé pour ton mariage ? nombre d'invités, RSVP reçus, retours…
-      results: [],
+      // TODO (optionnel) : ce que l'utilisation réelle a révélé et qui motive la refonte.
+      results: [
+        `Prototype conçu puis utilisé pour mon propre mariage : la solution a été éprouvée en conditions réelles`,
+        `Application en cours de refonte, à partir de ce retour d'expérience`,
+        `Site vitrine presque terminé, bientôt mis en production pour commencer à travailler le référencement (SEO)`,
+      ],
     },
   },
   {

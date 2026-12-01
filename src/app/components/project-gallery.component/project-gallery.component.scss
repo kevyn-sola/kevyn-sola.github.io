@@ -16,7 +16,8 @@
   display: grid;
   width: 100%;
   padding: 0;
-  border: none;
+  // Liseré : les captures sombres se détachent du fond du site
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   overflow: hidden;
   background: var(--bg-s2);
@@ -25,9 +26,8 @@
   img {
     grid-area: 1 / 1;
     width: 100%;
+    // Format naturel des images (toutes celles d'un carrousel ont le même)
     height: auto;
-    aspect-ratio: 1200 / 850;
-    object-fit: cover;
     display: block;
     opacity: 0;
     transition: opacity 0.35s ease;
